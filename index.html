@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Mobile Number</label>
+        <input type="number" placeholder="Enter your mobile number" required>
+
+        <label>Email ID</label>
+        <input type="email" placeholder="abc@gmail.com" required>
+
+        <label>Father Name</label>
+        <input type="text" placeholder="Enter your father name" required>
+
+        <label>Mother Name</label>
+        <input type="text" placeholder="Enter your mother name" required>
+
+       <label>Gender</label>
+
+       <div class="gender">
+        <label><input type="radio" name="gender"> Male</label>
+       <label><input type="radio" name="gender"> Female</label>
+      </div>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Course</label>
+        <select>
+            <option>Select your course</option>
+            <option>CSE</option>
+            <option>AIML</option>
+            <option>ECE</option>
+            <option>EEE</option>
+        </select>
+
+        <label>Address</label>
+        <textarea placeholder="Enter your address"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
